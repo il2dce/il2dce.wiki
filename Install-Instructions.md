@@ -1,7 +1,9 @@
-At certain development stages a binary release is provided at [https://github.com/il2dce/il2dce/releases](https://github.com/il2dce/il2dce/releases). This page contains instructions on how to install a binary release of IL2DCE.
+This page contains instructions on how to install a binary release of IL2DCE.
 
 # Install IL2DCE
-1. Download the latest binary release at [https://github.com/il2dce/il2dce/releases](https://github.com/il2dce/il2dce/releases) into a folder of your choice.
+At certain development stages a binary release is provided at [https://github.com/il2dce/il2dce/releases](https://github.com/il2dce/il2dce/releases). 
+
+1. Download the latest binary release into a folder of your choice.
 2. Navigate to this folder and execute the downloaded file (e.g. IL2DCE-a.b.c.d.exe).
 3. Accept the license agreement.
 4. Select the root path of your IL-2 Sturmovik: Cliffs of Dover installation ($home). This path depends on the root path of your Steam installation ($steam). The root path of IL-2 Sturmovik: Cliffs of Dover is always at "$steam\steamapps\common\il-2 sturmovik cliffs of dover\". For a default installation the path is
