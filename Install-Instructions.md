@@ -19,8 +19,7 @@ The installer creates files within the "$home\AddIns" and "$home\parts\IL2DCE" f
 The installer automatically calls the uninstaller of a already installed IL2DCE version.
 
 ## Uninstall IL2DCE
-1. Navigate to the folder "$home\parts\IL2DCE" and execute the uninstaller (uninst.exe). 
->> Example: "C:\Program Files (x86)\Steam\steamapps\common\il-2 sturmovik cliffs of dover\parts\IL2DCE\uninst.exe"
+1. Navigate to the folder "$home\parts\IL2DCE" and execute the uninstaller (uninst.exe). Example: "C:\Program Files (x86)\Steam\steamapps\common\il-2 sturmovik cliffs of dover\parts\IL2DCE\uninst.exe"
 2. Confirm the uninstall path.
 3. Finish the uninstall process.
 
