@@ -14,11 +14,11 @@ At certain development stages a binary release is provided at [https://github.co
 The installer creates files within the "$home\AddIns" and "$home\parts\IL2DCE" folder.
 
 # Update IL2DCE
-The installer automatically calls the uninstaller of a already installed IL2DCE version.
+The installer automatically calls the uninstaller of an already installed IL2DCE version.
 
 # Uninstall IL2DCE
 1. Navigate to the folder "$home\parts\IL2DCE" and execute the uninstaller (uninst.exe). Example: "C:\Program Files (x86)\Steam\steamapps\common\il-2 sturmovik cliffs of dover\parts\IL2DCE\uninst.exe"
 2. Confirm the uninstall path.
 3. Finish the uninstall process.
 
-The uninstaller removes the files that were created during the install process. It does not remove customer campaigns that were installed by the user.
+The uninstaller removes the files that were created during the install process. It does not remove additional campaigns that were installed by the user.
