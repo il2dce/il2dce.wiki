@@ -8,5 +8,6 @@ IL2DCE is developed using [Agile](https://en.wikipedia.org/wiki/Agile_software_d
 # (Dynamic Campaign)
 # Pilot Career
 # (Squadron Management)
+# (Quick Mission)
 # Campaign creation
 # Installer
