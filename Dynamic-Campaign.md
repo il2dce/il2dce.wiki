@@ -33,6 +33,6 @@ If one of the airfields close to the depot doesn't have full fuel storages a oco
 ### Day x+5: Airfield
 The Airfield.mis contains a fuel depot building to mark the location of the depot area of the airfield. Each fuel column that arrives at the airfield is represented as a fuel depot building at that location.
 
-# Sattelite airfiels
+# Satellite airfiels
 The Airfiels.mis contains waypoints from the sector airfield to the assigned sattelite airfields.
 ...
