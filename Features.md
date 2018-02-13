@@ -14,4 +14,3 @@ Use the same mission generate, however user can set the parameters for the gener
 # Campaigns
 * Default campaigns
 * User can create own campaigns
-# Installer
