@@ -3,11 +3,15 @@ This page contains a list and a short description of the features of IL2DCE.
 IL2DCE is developed using [Agile](https://en.wikipedia.org/wiki/Agile_software_development) principles. This means there is an ongoing development of the features beginning with a first basic implementation. The features are then improved over time until all requirements are fullfilled. The development of features in brackets has not started yet.
 
 # Singleplayer
-(and Quick Mission)
+* Pilot Career
+* (Squadron Management)
+# (Quick Mission)
+Use the same mission generate, however user can set the parameters for the generated mission)
 # (Cooperative Multiplayer)
 # Mission Generator
-(and dynamic campaign)
-# Pilot Career
-(and squadron managment)
-# Campaign
+* Randomly generated missions with different mission types for fighter and bombers
+* (Dynamic campaign)
+# Campaigns
+* Default campaigns
+* User can create own campaigns
 # Installer
