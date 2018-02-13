@@ -8,8 +8,8 @@ IL2DCE is developed using [Agile](https://en.wikipedia.org/wiki/Agile_software_d
 # (Quick Mission)
 Use the same mission generate, however user can set the parameters for the generated mission)
 # (Cooperative Multiplayer)
-# Mission Generator
-* Randomly generated missions with different mission types for fighter and bombers
+# Generator
+* Mission Generator: Randomly generated missions with various mission types for fighter and bombers.
 * (Dynamic campaign)
 # Campaigns
 * Default campaigns
