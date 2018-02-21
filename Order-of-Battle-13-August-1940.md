@@ -1,22 +1,15 @@
 # Luftwaffe
 
-***
+### Luftflotte 2
 
-> **I/Kampfgeschwader 1**  
-> Airfield: Montdidier  
-> Aircraft: Heinkel He 111  
-> **II/Kampfgeschwader 2**  
-> Airfield: Montdidier  
-> Aircraft: Heinkel He 111  
-> **III/Kampfgeschwader 2**  
-> Airfield: Rosières-en-Santerre   
-> Aircraft: Heinkel He 111 
+| Group/Squadron | Aircraft | Location/Airfield | On map |
+| - | - | - | - |
+| I/Kampfgeschwader 1 | Heinkel He 111 | Montdidier | Yes |
+| II/Kampfgeschwader 1 | Heinkel He 111 | Montdidier | Yes |
+| III/Kampfgeschwader 1 | Heinkel He 111  | Rosières-en-Santerre | Yes |
+| Stab/Kampfgeschwader 76 | Dornier Do 17 | Cormeilles-en-Vexin | Yes |
 
-***
 
-> **Stab/Kampfgeschwader 76**  
-> Airfield: Cormeilles-en-Vexin  
-> Aircraft: Dornier Do 17  
 > **I/Kampfgeschwader 76**  
 > Airfield: Beauvais  
 > Aircraft: Dornier Do 17  
