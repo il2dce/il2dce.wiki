@@ -12,7 +12,7 @@
 | ✔️ | I./KG 76 | Do 17 Z-2 | Beauvais ||
 | ✔️ | II./KG 76 | Ju 88 A-1 | Creil ||
 | ✔️ | III./KG 76 | Do 17 Z-2 | Cormeilles-en-Vexin ||
-| | 5./AufkGr 122 | ⚠️ Fw 200 C-1, Br.20M or Do 215 B-1 | Haute-Fontaine |Ju 88, He 111, Do 17P |
+| ✔️ | 5./AufkGr 122 | Do 215 B-1 | Haute-Fontaine |Ju 88, He 111, Do 17P |
 
 ### II. Fliegerkorps
 | | Group/Squadron | Aircraft | Airfield | Historical Remark |
@@ -33,7 +33,22 @@
 | | 3./ErprGr 210 | Bf 109 ❓/B | Calais-Marck | |
 | | I.(Jagd)/LG 2 | Bf 109 ❓ | Calais | since August 4|
 | | II.(Schlacht)/LG 2 | Bf 109 ❓/B | Calais | since August 13 |
-| | 7.(F)/LG 2 | ⚠️Fw 200 C-1, Br.20M or Do 215 B-1 | ⛅️ | Ghent/Brussels with Do 17P |
-|  | 9.(H)/LG 2 | ⚠️Bf 108 B-2 or Cr.42 | ⛅️ | ⚠️ Unknown location in Belgium with Hs 126, Fw 189 |
+| | 7.(F)/LG 2 | Do 215 B-1 | ⛅️ | Ghent/Brussels; Do 17P |
+| | 9.(H)/LG 2 | Bf 108 B-2 | ⛅️ | ⚠️ Unknown location in Belgium; Hs 126, Fw 189 |
 
 ### IX. Fliegerkorps
+| | Group/Squadron | Aircraft | Airfield | Historical Remark |
+| - | - | - | - | - |
+| | I./KG 4 | He 111 ❓ | ⛅️ | Soesterberg |
+| | II./KG 4 | He 111 ❓ | ⛅️ | Eindhoven |
+| | III./KG 4 | Ju 88 A-1 | ⛅️ | Amsterdam/Schiphol |
+| | KGr 100 | He 111 ❓ | ⛅️ | Vannes |
+| | KüstGr 126 | He 111 ❓ | ⛅️ | ⚠️ Unknown location, Mine laying |
+| | 3./AufkGr 122 | Do 215 B-1 | ⛅️ |Eindhoven; Ju 88, ⚠️He 100 |
+
+### Jagdfliegerführer 2
+| | Group/Squadron | Aircraft | Airfield | Historical Remark |
+| - | - | - | - | - |
+| | I./JG 3 | Bf 109 ❓ | Colembert | ⚠️ Current missing in template|
+| | II./JG 3 | Bf 109 ❓ | Samer ||
+| | III./JG 3 | Bf 109 ❓ | Desvres ||
