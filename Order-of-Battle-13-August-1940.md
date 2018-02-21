@@ -12,7 +12,7 @@
 | | I./Kampfgeschwader 76 | Do 17 ❓ | Beauvais ||
 | ✔️ | II./Kampfgeschwader 76 | Ju 88 A-1 | Creil ||
 | | III./Kampfgeschwader 76 | Do 17 ❓ | Cormeilles-en-Vexin ||
-| ✔️ | 5./Aufklärungsgruppe 122 | FW 200 C-1 | Haute-Fontaine |Ju 88, He 111, Do 17P |
+| ✔️ | 5./Aufklärungsgruppe 122 | Fw 200 C-1 | Haute-Fontaine |Ju 88, He 111, Do 17P |
 
 ### II. Fliegerkorps
 | | Group/Squadron | Aircraft | Airfield | Historical Remark |
@@ -33,7 +33,7 @@
 | | 3./Erprobungsgruppe 210 | Bf 109 ❓/B | Calais-Marck | Fighter-Bomber |
 | | I.(Jagd)/Lehrgeschwader 2 | Bf 109 ❓ | Calais | since August 4|
 | | II.(Schlacht)/Lehrgeschwader 2 | Bf 109 ❓/B | Calais | since August 13 |
-| | 7.(F)/Lehrgeschwader 2 | Bf 110 ❓ | Ghent/Brussels | Long-Recon??? |
-| | 9.(H)(Pz)/Lehrgeschwader 2 | Bf 110 ❓ | ⚠️ Unknown Belgium | Bf110, Hs 126 |
+| | 7.(F)/Lehrgeschwader 2 | Fw 200 C-1| :partly_sunny: | Ghent/Brussels with Do 17P |
+| | 9.(H)/Lehrgeschwader 2 | :question:  | :partly_sunny: | ⚠️ Unknown Belgium with Hs 126, Fw 189 |
 
 ### IX. Fliegerkorps
