@@ -17,15 +17,15 @@
 ### II. Fliegerkorps
 | | Group/Squadron | Aircraft | Airfield | Historical Remark |
 | - | - | - | - | - |
-| | I./KG 2 | Do 17 Z-2 | ⛅️ | Épinoy ↔️ Arras Saint-Liger instead? |
+| | I./KG 2 | Do 17 Z-2 | ⛅️ Épinoy | Arras Saint-Liger instead? |
 | | II./KG 2 | Do 17 Z-2 | Arras ||
-| | III./KG 2 | Do 17 Z-2 | ⛅️ | Cambrai ↔️ Arras Saint-Liger instead? |
-| | I./KG 3 | Do 17 Z-2 | ⛅️ | Le Culot |
-| | II./KG 3 | Do 17 Z-2 | ⛅️ | Antwerp/Deurne |
-| | III./KG 3 | Do 17 Z-2 | ⛅️ | Sint-Truiden |
-| | I./KG 53 | He 111 ❓ | ⛅️ | Lille-Nord ↔️ Merville Galonne instead? |
-| | II./KG 53 | He 111 ❓ | ⛅️ | Lille-Nord ↔️ Merville Galonne instead? |
-| | III./KG 53 | He 111 ❓ | ⛅️ | Lille-Nord ↔️ Merville Galonne instead? |
+| | III./KG 2 | Do 17 Z-2 | ⛅️ Cambrai | Arras Saint-Liger instead? |
+| | I./KG 3 | Do 17 Z-2 | ⛅️ Le Culot || 
+| | II./KG 3 | Do 17 Z-2 | ⛅️ Antwerp/Deurne ||
+| | III./KG 3 | Do 17 Z-2 | ⛅️ Sint-Truiden ||
+| | I./KG 53 | He 111 ❓ | ⛅️ Lille-Nord | Merville Galonne instead? |
+| | II./KG 53 | He 111 ❓ | ⛅️ Lille-Nord | Merville Galonne instead? |
+| | III./KG 53 | He 111 ❓ | ⛅️ Lille-Nord | Merville Galonne instead? |
 | ✔️ | II./StG 3 | Ju 87 B-2 | Pas de Calais ||
 | ✔️ | IV./StG 3 | Ju 87 B-2 | Tramecourt ||
 | | 1./ErprGr 210 | Bf 110 ❓/B | Calais-Marck | |
@@ -33,18 +33,18 @@
 | | 3./ErprGr 210 | Bf 109 ❓/B | Calais-Marck | |
 | | I.(Jagd)/LG 2 | Bf 109 ❓ | Calais | since August 4|
 | | II.(Schlacht)/LG 2 | Bf 109 ❓/B | Calais | since August 13 |
-| | 7.(F)/LG 2 | Do 215 B-1 | ⛅️ | Ghent/Brussels; Do 17P |
-| | 9.(H)/LG 2 | Bf 108 B-2 | ⛅️ | ⚠️ Unknown location in Belgium; Hs 126, Fw 189 |
+| | 7.(F)/LG 2 | Do 215 B-1 | ⛅️ Ghent/Brussels | Do 17P |
+| | 9.(H)/LG 2 | Bf 108 B-2 | ⛅️ ⚠️ Unknown | Hs 126, Fw 189 |
 
 ### IX. Fliegerkorps
 | | Group/Squadron | Aircraft | Airfield | Historical Remark |
 | - | - | - | - | - |
-| | I./KG 4 | He 111 ❓ | ⛅️ | Soesterberg |
-| | II./KG 4 | He 111 ❓ | ⛅️ | Eindhoven |
-| | III./KG 4 | Ju 88 A-1 | ⛅️ | Amsterdam/Schiphol |
-| | KGr 100 | He 111 ❓ | ⛅️ | Vannes |
-| | KüstGr 126 | He 111 ❓ | ⛅️ | ⚠️ Unknown location, Mine laying |
-| | 3./AufkGr 122 | Do 215 B-1 | ⛅️ |Eindhoven; Ju 88, ⚠️He 100 |
+| | I./KG 4 | He 111 ❓ | ⛅️ Soesterberg || 
+| | II./KG 4 | He 111 ❓ | ⛅️ Eindhoven || 
+| | III./KG 4 | Ju 88 A-1 | ⛅️ Amsterdam/Schiphol || 
+| | KGr 100 | He 111 ❓ | ⛅️ Vannes || 
+| | KüstGr 126 | He 111 ❓ | ⛅️ ⚠️ Unknown | Mine laying |
+| | 3./AufkGr 122 | Do 215 B-1 | ⛅️ Eindhoven | Ju 88, ⚠️He 100 |
 
 ### Jagdfliegerführer 2
 | | Group/Squadron | Aircraft | Airfield | Historical Remark |
@@ -52,3 +52,34 @@
 | | I./JG 3 | Bf 109 ❓ | Colembert | ⚠️ Current missing in template|
 | | II./JG 3 | Bf 109 ❓ | Samer ||
 | | III./JG 3 | Bf 109 ❓ | Desvres ||
+| | I./JG 26 | Bf 109 ❓ | Audenbert ||
+| | II./JG 26 | Bf 109 ❓ | Marquise ||
+| | III./JG 26 | Bf 109 ❓ | Caffiers ||
+| | I./JG 51 | Bf 109 ❓ | Wissant ||
+| ✔️ | II./JG 51 | Bf 109 E-3 | Wissant ||
+| | III./JG 51 | Bf 109 ❓ | St. Omer ||
+| | I./JG 52 | Bf 109 ❓ | Coquelles ||
+| | II./JG 52 | Bf 109 ❓ | Peuplingne ||
+| | I./JG 54 | Bf 109 ❓ | Guînes ||
+| | II./JG 54 | Bf 109 ❓ | Hermalinghen ||
+| | III./JG 54 | Bf 109 ❓ | Guînes ||
+| | I./LG 2 | Bf 109 ❓ | Calais-Marck |⚠️ duplicate|
+| | Stab/ZG 26 | Bf 110 ❓ | ⛅️ Lille ||
+| | I./ZG 26 | Bf 110 ❓ | Yvrench ||
+| | II./ZG 26 | Bf 110 ❓ | Crécy ||
+| | III./ZG 26 | Bf 110 ❓ | Barley ||
+| | Stab/ZG 76 | Bf 110 ❓ | ⛅️ Laval || 
+| | II./ZG 76 | Bf 110 ❓ | Abbeville ||
+| | III./ZG 76 | Bf 110 ❓ | ⛅️ Laval || 
+
+## Luftflotte 3
+| | Group/Squadron | Aircraft | Airfield | Historical Remark |
+| - | - | - | - | - |
+| | Wettererkundungstaffel 51 | Do 215 B-1 ❓ | ⛅️ Versailles-Buc | Do 17, He 111 | 
+
+### IV. Fliegerkorps
+| | Group/Squadron | Aircraft | Airfield | Historical Remark |
+| - | - | - | - | - |
+| | I./LG 1 | Ju 88 A-1 | ⛅️ Orléans/Bricy || 
+| | II./LG 1 | Ju 88 A-1 | ⛅️ Orléans/Bricy || 
+| | III./LG 1 | Ju 88 A-1 | ⛅️ Châteaudun || 
