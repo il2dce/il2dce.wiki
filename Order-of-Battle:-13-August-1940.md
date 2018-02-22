@@ -110,5 +110,5 @@
 ### VII. Fliegerkorps
 | | Group/Squadron | Aircraft | Airfield | Remarks |
 | - | - | - | - | - |
-| ✔️ | I./StG 1 | Ju 87 B-2 | 🌳 Angers |⚠️ Missing in template|
+| | I./StG 1 | Ju 87 B-2 | 🌳 Angers |⚠️ Missing in template|
 | ✔️ | II./StG 1 | Ju 87 B-2 | 🌳 Angers ||
