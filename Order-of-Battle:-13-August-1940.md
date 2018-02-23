@@ -88,7 +88,7 @@
 | | III./KG 27 | He 111 ❓ | ⛅️ Rennes ||
 | | Stab/KG 40 | He 111 ❓ | ⛅️ Brest-Guipavas | Ju 88| 
 | | I./KG 40 | Fw 200 C-1 | ⛅️ Brest-Guipavas ||
-| | Stab/StG 3 | Do 215 B-1 | ⛅️ Caen | Ju 87, Dornier Do 17 |
+| | Stab/StG 3 | Do 215 B-1 | ⛅️ Caen | Ju 87, Do 17 |
 | | KGr 806 | Ju 88 A-1 | ⛅️ Nantes | Maritime bombers |
 | | 3./AufklGr 31 | Do 215 B-1 | ⛅️ Rennes | Do 17, Ju 88, Bf 110 |
 | | 3./AufklGr 121 | Do 215 B-1 | ⚠️ North-West France | Ju 88 |
@@ -112,3 +112,32 @@
 | - | - | - | - | - |
 | | I./StG 1 | Ju 87 B-2 | 🌳 Angers |⚠️ Missing in template|
 | ✔️ | II./StG 1 | Ju 87 B-2 | 🌳 Angers ||
+| | I./StG 2 | Ju 87 B-2 | ⛅️ St. Malo ||
+| | II./StG 2 | Ju 87 B-2 | ⛅️ Lannion ||
+| ✔️ | I./StG 77 | Ju 87 B-2 | 🌳 Caen ||
+| ✔️ | II./StG 77 | Ju 87 B-2 | 🌳 Caen ||
+| ✔️ | III./StG 77 | Ju 87 B-2 | 🌳 Caen ||
+| ✔️ | V./LG 1 | Bf 110 | 🌳 Caen ||
+| | 2./AufkGr 11 | Do 215 B-1 | 🌳 Bernay |Do 17, Bf 110 |
+| | 2./AufkGr 123 | Do 215 B-1 | ⛅️ Paris |Do 17, Ju 88 |
+
+### VII. Jagdfliegerführer 3
+| | Group/Squadron | Aircraft | Airfield | Remarks |
+| - | - | - | - | - |
+| | Stab/JG 2 | Bf 109 E-4 | 🌳 Beaumont-le-Roger ||
+| ✔️ | I./JG 2 | Bf 109 E-4 | 🌳 Beaumont-le-Roger ||
+| ✔️ | II./JG 2 | Bf 109 E-4 | 🌳 Beaumont-le-Roger ||
+| ✔️ | III./JG 2 | Bf 109 E-4 | 🌳 Le Havre ||
+| | Stab/JG 27 | Bf 109 ❓ | 🌳 Cherbourg-West ||
+| | I./JG 27 | Bf 109 ❓ | 🌳 Plumetot ||
+| | II./JG 27 | Bf 109 ❓ | 🌳 Crépon ||
+| | III./JG 27 | Bf 109 ❓ | 🌳 Carquebut ||
+| | Stab/JG 53 | Bf 109 ❓ | 🌳 Cherbourg ||
+| | I./JG 53 | Bf 109 ❓ | ⛅️ Rennes ||
+| | II./JG 53 | Bf 109 ❓ | ⛅️ Dinan ||
+| | III./JG 53 | Bf 109 ❓ | 🌳 Sempy | also Brest |
+| | Stab/ZG 2 | Bf 110 ❓ | ⛅️ Toussus-le-Noble ||
+| | I./ZG 2 | Bf 110 ❓ | 🌳 Armiens ||
+| | II./ZG 2 | Bf 110 ❓ | ⛅️ Guyancourt ||
+
+
