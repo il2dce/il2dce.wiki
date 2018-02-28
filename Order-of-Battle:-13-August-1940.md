@@ -51,7 +51,7 @@
 | - | - | - | - | - |
 | | I./JG 3 | Bf 109 ❓ | 🌳Colembert | ⚠️ Missing in template |
 | | II./JG 3 | Bf 109 ❓ | 🌳 Samer ||
-| | III./JG 3 | Bf 109 ❓ | 🌳 Desvres | ⚠️ Airfield seems to be bugged in 4.5 |
+| | III./JG 3 | Bf 109 ❓ | 🌳 Desvres | ⚠️ Airfield bugged in 4.5 |
 | | I./JG 26 | Bf 109 ❓ | 🌳 Audenbert ||
 | | II./JG 26 | Bf 109 ❓ | 🌳 Marquise ||
 | | III./JG 26 | Bf 109 ❓ | 🌳 Caffiers ||
