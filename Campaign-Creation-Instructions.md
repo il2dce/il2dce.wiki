@@ -27,10 +27,20 @@ Template missions are used to define location based data of the campaign. For ex
 
 These templates can be created within the Full Mission Builder and afterwards don't need any further modification. 
 
-## Static Template Conventions
+## Environment Template
+Defines location of scenery and buildings.
+
+## Static Template
+Defines location of depots, supply routes, ...
+
+Conventions:
+* ...
 
 ## Initial Template Conventions
+Defines the initial location of air and ground units.
 
+Conventions:
+* ...
 
 
 
