@@ -22,10 +22,31 @@
 | | 151 Sqn | Hurricane I | 🌳 North Weald ||
 | | 85 Sqn | Hurricane I | ⛅️ Martlesham | One Flight |
 | | 25 Sqn | Blenheim ❓ | ⛅️ Martlesham ||
-| | 64 Sqn | Spitfire | 🌳 Kenley ||
-| | 64 Sqn | Spitfire | 🌳 Kenley ||
-| | 64 Sqn | Spitfire | 🌳 Kenley ||
-| | 64 Sqn | Spitfire | 🌳 Kenley ||
+| | 64 Sqn | Spitfire I | 🌳 Kenley ||
+| | 615 Sqn | Hurricane I | 🌳 Kenley ||
+| | 111 Sqn | Spitfire I | 🌳 Croydon ||
+| | 1 Sqn RCAF | Spitfire I | 🌳 Croydon | Operational 17 Aug |
+| | 65 Sqn | Spitfire I | 🌳 Hornchurch ||
+| | 74 Sqn | Spitfire I | 🌳 Hornchurch ||
+| | 54 Sqn | Spitfire I | 🌳 Hornchurch ||
+| | 43 Sqn | Hurricane I | 🌳 Tangmere ||
+| | 145 Sqn | Hurricane I | ⚠️ Westhampnet | missing on map, use Tangmere |
+| | 601 Sqn | Spitfire I | 🌳 Tangmere ||
+| | 17 Sqn | Spitfire I | ⛅️ Debden | Operational 17 Aug |
+| | 85 Sqn | Hurricane I | ⛅️ Debden | One Flight |
+| | 1 Sqn | Hurricane I | 🌳 Northolt ||
+| | 257 Sqn | Hurricane I | 🌳 Northolt ||
+| | 303 Sqn | Hurricane I | 🌳 Northolt ||
+
+### 10 Group
+
+...
+
+
+### 12 Group
+
+
+...
 
 
 
