@@ -6,8 +6,32 @@
 | ✔️ | Complete and confirmed, air unit is in the template |
 | ⚠️ | Warning or conflicting information, see remark for details |
 
+# Royal Air Force
 
-# Luftwaffe
+## Fighter Command (8 August 1940)
+
+### 11 Group
+
+| | Group/Squadron | Aircraft | Airfield | Remarks |
+| - | - | - | - | - |
+| | 32 Sqn | Hurricane I | 🌳 Biggin Hill ||
+| | 501 Sqn | Hurricane I | 🌳 Gravesend ||
+| | 610 Sqn | Spitfire I | 🌳 Biggin Hill ||
+| | 600 Sqn | Blenheim ❓ | 🌳 Manston ||
+| | 56 Sqn | Hurricane I | 🌳 North Weald ||
+| | 151 Sqn | Hurricane I | 🌳 North Weald ||
+| | 85 Sqn | Hurricane I | ⛅️ Martlesham | One Flight |
+| | 25 Sqn | Blenheim ❓ | ⛅️ Martlesham ||
+| | 64 Sqn | Spitfire | 🌳 Kenley ||
+| | 64 Sqn | Spitfire | 🌳 Kenley ||
+| | 64 Sqn | Spitfire | 🌳 Kenley ||
+| | 64 Sqn | Spitfire | 🌳 Kenley ||
+
+
+
+## Bomber Command ???
+
+# Luftwaffe (13 August 1940)
 
 ## Luftflotte 2
 ### I. Fliegerkorps
