@@ -1,3 +1,12 @@
+| Symbol | Meaning |
+| - | - |
+| ❓ | Unkown aircraft type or subtype |
+| 🌳 | Airfield is on map |
+| ⛅️ | Airfield is not on map (use airstart) |
+| ✔️ | Complete and confirmed, air unit is in the template |
+| ⚠️ | Warning or conflicting information, see remark for details |
+
+
 # Luftwaffe
 
 ## Luftflotte 2
