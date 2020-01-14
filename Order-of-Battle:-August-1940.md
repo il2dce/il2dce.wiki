@@ -62,6 +62,11 @@ http://www.rafcommands.com/Ross/Bomber/indexB.html#anchor105325
 | - | - | - | - | - |
 | | 12 Sqn | Battle I | 🌳 Thorney Island, Eastchurch | ⚠️ Wellington II, 11/40 |
 
+http://www.rafcommands.com/Ross/Bomber/12B.html
+http://www.rafcommands.com/Ross/Bomber/142B.html
+http://www.rafcommands.com/Ross/Bomber/103B.html
+http://www.rafcommands.com/Ross/Bomber/150B.html
+
 ### 2 Group
 
 | | Group/Squadron | Aircraft | Airfield | Remarks |
@@ -71,6 +76,21 @@ http://www.rafcommands.com/Ross/Bomber/indexB.html#anchor105325
 | | 21 Sqn | Blenheim IV | ⛅️ Watton, Bodney ||
 | | 40 Sqn | Blenheim IV | ⛅️ Wyton  | To 3 Group, 01/11/40, Wellington IC, 11/40|
 
+http://www.rafcommands.com/Ross/Bomber/40B.html
+http://www.rafcommands.com/Ross/Bomber/21B.html
+http://www.rafcommands.com/Ross/Bomber/18B.html
+http://www.rafcommands.com/Ross/Bomber/15B.html
+http://www.rafcommands.com/Ross/Bomber/57B.html
+http://www.rafcommands.com/Ross/Bomber/82B.html
+http://www.rafcommands.com/Ross/Bomber/88B.html
+http://www.rafcommands.com/Ross/Bomber/139B.html
+http://www.rafcommands.com/Ross/Bomber/114B.html
+http://www.rafcommands.com/Ross/Bomber/110B.html
+http://www.rafcommands.com/Ross/Bomber/107B.html
+http://www.rafcommands.com/Ross/Bomber/105B.html
+http://www.rafcommands.com/Ross/Bomber/101B.html
+http://www.rafcommands.com/Ross/Bomber/218B.html
+
 ### 3 Group
 
 | | Group/Squadron | Aircraft | Airfield | Remarks |
@@ -79,6 +99,18 @@ http://www.rafcommands.com/Ross/Bomber/indexB.html#anchor105325
 | | 9 Sqn | Wellington Ic | ⛅️ Honington||
 | | 37 Sqn | Wellington Ia | ⛅️ Feltwell| Wellington Ic. To Middle East, 11/40|
 | | 38 Sqn | Wellington Ia | ⛅️ Marham| Wellington Ic. To Coastal Command, 11/40|
+
+http://www.rafcommands.com/Ross/Bomber/38B.html
+http://www.rafcommands.com/Ross/Bomber/37B.html
+http://www.rafcommands.com/Ross/Bomber/7B.html
+http://www.rafcommands.com/Ross/Bomber/9B.html
+http://www.rafcommands.com/Ross/Bomber/75B.html
+http://www.rafcommands.com/Ross/Bomber/99B.html
+http://www.rafcommands.com/Ross/Bomber/149B.html
+http://www.rafcommands.com/Ross/Bomber/115B.html
+http://www.rafcommands.com/Ross/Bomber/109B.html
+http://www.rafcommands.com/Ross/Bomber/214B.html
+http://www.rafcommands.com/Ross/Bomber/311B.html
 
 ### 4 Group
 
