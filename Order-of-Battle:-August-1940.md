@@ -30,10 +30,10 @@
 | | 74 Sqn | Spitfire I | 🌳 Hornchurch ||
 | | 54 Sqn | Spitfire I | 🌳 Hornchurch ||
 | | 43 Sqn | Hurricane I | 🌳 Tangmere ||
-| | 145 Sqn | Hurricane I | ⚠️ Westhampnet | missing on map, use Tangmere |
+| | 145 Sqn | Hurricane I | ⚠️ Westhampnet | Missing, use Tangmere |
 | | 601 Sqn | Spitfire I | 🌳 Tangmere ||
-| | 17 Sqn | Spitfire I | ⛅️ Debden ||
-| | 85 Sqn | Hurricane I | ⛅️ Debden | One Flight |
+| | 17 Sqn | Spitfire I | ⛅️ Debden |use North Weald|
+| | 85 Sqn | Hurricane I | ⛅️ Debden | One Flight, use North Weald |
 | | 1 Sqn | Hurricane I | 🌳 Northolt ||
 | | 257 Sqn | Hurricane I | 🌳 Northolt ||
 | | 303 Sqn | Hurricane I | 🌳 Northolt ||
@@ -43,10 +43,10 @@
 | - | - | - | - | - |
 | | 87 Sqn | Hurricane I | ⛅️ Exeter ||
 | | 213 Sqn | Hurricane I | ⛅️ Exeter ||
-| | 92 Sqn | Spitfire I | ⚠️ Pembury | Airfield missing |
-| | 609 Sqn | Spitfire I | ⚠️ Middle Wallop | Airfield missing |
-| | 638 Sqn | Hurricane I | ⚠️ Middle Wallop | Airfield missing |
-| | 604 Sqn | Blenheim ❓ | ⚠️ Middle Wallop | Airfield missing |
+| | 92 Sqn | Spitfire I | ⛅️ Pembury ||
+| | 609 Sqn | Spitfire I | ⚠️ Middle Wallop | Missing, use Andover |
+| | 638 Sqn | Hurricane I | ⚠️ Middle Wallop | Missing, use Andover |
+| | 604 Sqn | Blenheim ❓ | ⚠️ Middle Wallop | Missing, use Andover |
 | | 152 Sqn | Spitfire I | ⛅️ Warmwell ||
 | | 234 Sqn | Spitfire I | ⛅️ St Eval ||
 | | 247 Sqn | Gladiator ❓ | ⛅️ Roborough ||
