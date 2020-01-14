@@ -61,11 +61,9 @@ http://www.rafcommands.com/Ross/Bomber/indexB.html#anchor105325
 | | Group/Squadron | Aircraft | Airfield | Remarks |
 | - | - | - | - | - |
 | | 12 Sqn | Battle I | 🌳 Thorney Island, Eastchurch | ⚠️ Wellington II, 11/40 |
-
-http://www.rafcommands.com/Ross/Bomber/12B.html
-http://www.rafcommands.com/Ross/Bomber/142B.html
-http://www.rafcommands.com/Ross/Bomber/103B.html
-http://www.rafcommands.com/Ross/Bomber/150B.html
+| | 142 Sqn | Battle I | 🌳 Eastchurch | ⚠️ Wellington II, 11/40|
+| | 103 Sqn | Battle I | ⛅️ Newton | ⚠️ Wellington Ic, 10/40|
+| | 150 Sqn | Battle I | ⛅️ Newton |⚠️ Wellington Ia, 10/40|
 
 ### 2 Group
 
