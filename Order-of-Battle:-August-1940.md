@@ -56,6 +56,44 @@
 
 http://www.rafcommands.com/Ross/Bomber/indexB.html#anchor105325
 
+### 1 Group
+
+| | Group/Squadron | Aircraft | Airfield | Remarks |
+| - | - | - | - | - |
+| | 12 Sqn | Battle I | 🌳 Thorney Island, Eastchurch | ⚠️ Wellington II, 11/40 |
+
+### 2 Group
+
+| | Group/Squadron | Aircraft | Airfield | Remarks |
+| - | - | - | - | - |
+| | 15 Sqn | Blenheim IV | ⛅️ Wyton | Wellington II, 11/40 |
+| | 18 Sqn | Blenheim IV | ⛅️ West Raynham ||
+| | 21 Sqn | Blenheim IV | ⛅️ Watton, Bodney ||
+| | 40 Sqn | Blenheim IV | ⛅️ Wyton  | To 3 Group, 01/11/40, Wellington IC, 11/40|
+
+### 3 Group
+
+| | Group/Squadron | Aircraft | Airfield | Remarks |
+| - | - | - | - | - |
+| | 7 Sqn | Stirling I | ⛅️ Leeming|⚠️|
+| | 9 Sqn | Wellington Ic | ⛅️ Honington||
+| | 37 Sqn | Wellington Ia | ⛅️ Feltwell| Wellington Ic. To Middle East, 11/40|
+| | 38 Sqn | Wellington Ia | ⛅️ Marham| Wellington Ic. To Coastal Command, 11/40|
+
+### 4 Group
+
+| | Group/Squadron | Aircraft | Airfield | Remarks |
+| - | - | - | - | - |
+| | 10 Sqn | Whitley V | ⛅️ Leeming|⚠️|
+| | 51 Sqn | Whitley V | ⛅️ Dishforth|⚠️|
+
+### 5 Group
+| | Group/Squadron | Aircraft | Airfield | Remarks |
+| - | - | - | - | - |
+| | 44 Sqn | Hampden I | ⛅️ Waddington|⚠️|
+| | 49 Sqn | Hampden I | ⛅️ Scampton|⚠️|
+| | 50 Sqn | Hampden I | ⛅️ Lindholme|⚠️|
+
 # Luftwaffe (13 August 1940)
 
 ## Luftflotte 2
