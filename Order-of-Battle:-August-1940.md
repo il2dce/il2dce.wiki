@@ -32,25 +32,29 @@
 | | 43 Sqn | Hurricane I | 🌳 Tangmere ||
 | | 145 Sqn | Hurricane I | ⚠️ Westhampnet | missing on map, use Tangmere |
 | | 601 Sqn | Spitfire I | 🌳 Tangmere ||
-| | 17 Sqn | Spitfire I | ⛅️ Debden | Operational 17 Aug |
+| | 17 Sqn | Spitfire I | ⛅️ Debden ||
 | | 85 Sqn | Hurricane I | ⛅️ Debden | One Flight |
 | | 1 Sqn | Hurricane I | 🌳 Northolt ||
 | | 257 Sqn | Hurricane I | 🌳 Northolt ||
 | | 303 Sqn | Hurricane I | 🌳 Northolt ||
 
 ### 10 Group
+| | Group/Squadron | Aircraft | Airfield | Remarks |
+| - | - | - | - | - |
+| | 87 Sqn | Hurricane I | ⛅️ Exeter ||
+| | 213 Sqn | Hurricane I | ⛅️ Exeter ||
+| | 92 Sqn | Spitfire I | ⚠️ Pembury | Airfield missing |
+| | 609 Sqn | Spitfire I | ⚠️ Middle Wallop | Airfield missing |
+| | 638 Sqn | Hurricane I | ⚠️ Middle Wallop | Airfield missing |
+| | 604 Sqn | Blenheim ❓ | ⚠️ Middle Wallop | Airfield missing |
+| | 152 Sqn | Spitfire I | ⛅️ Warmwell ||
+| | 234 Sqn | Spitfire I | ⛅️ St Eval ||
+| | 247 Sqn | Gladiator ❓ | ⛅️ Roborough ||
+| | 236 Sqn | Blenheim ❓ | 🌳 Thorney Island | Coastal Command|
 
-...
+## Bomber Command (???)
 
-
-### 12 Group
-
-
-...
-
-
-
-## Bomber Command ???
+???
 
 # Luftwaffe (13 August 1940)
 
