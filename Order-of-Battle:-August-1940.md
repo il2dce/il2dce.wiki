@@ -54,7 +54,7 @@
 
 ## Bomber Command (???)
 
-???
+http://www.rafcommands.com/Ross/Bomber/indexB.html#anchor105325
 
 # Luftwaffe (13 August 1940)
 
