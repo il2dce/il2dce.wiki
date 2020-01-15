@@ -10,6 +10,8 @@
 
 ## Fighter Command (8 August 1940)
 
+Source: https://www.battleofbritain1940.net/document-28.html
+
 ### 11 Group
 
 | | Group/Squadron | Aircraft | Airfield | Remarks |
@@ -52,11 +54,14 @@
 | | 247 Sqn | Gladiator ❓ | ⛅️ Roborough ||
 | | 236 Sqn | Blenheim ❓ | 🌳 Thorney Island | Coastal Command|
 
-## Bomber Command (???)
+## Bomber Command (August 1940)
 
+Source: 
 http://www.rafcommands.com/Ross/Bomber/indexB.html#anchor105325
 
 ### 1 Group
+
+Used Battle I, not available.
 
 | | Group/Squadron | Aircraft | Airfield | Remarks |
 | - | - | - | - | - |
@@ -70,59 +75,41 @@ http://www.rafcommands.com/Ross/Bomber/indexB.html#anchor105325
 | | Group/Squadron | Aircraft | Airfield | Remarks |
 | - | - | - | - | - |
 | | 15 Sqn | Blenheim IV | ⛅️ Wyton | Wellington II, 11/40 |
-| | 18 Sqn | Blenheim IV | ⛅️ West Raynham ||
-| | 21 Sqn | Blenheim IV | ⛅️ Watton, Bodney ||
 | | 40 Sqn | Blenheim IV | ⛅️ Wyton  | To 3 Group, 01/11/40, Wellington IC, 11/40|
-
-http://www.rafcommands.com/Ross/Bomber/40B.html
-http://www.rafcommands.com/Ross/Bomber/21B.html
-http://www.rafcommands.com/Ross/Bomber/18B.html
-http://www.rafcommands.com/Ross/Bomber/15B.html
-http://www.rafcommands.com/Ross/Bomber/57B.html
-http://www.rafcommands.com/Ross/Bomber/82B.html
-http://www.rafcommands.com/Ross/Bomber/88B.html
-http://www.rafcommands.com/Ross/Bomber/139B.html
-http://www.rafcommands.com/Ross/Bomber/114B.html
-http://www.rafcommands.com/Ross/Bomber/110B.html
-http://www.rafcommands.com/Ross/Bomber/107B.html
-http://www.rafcommands.com/Ross/Bomber/105B.html
-http://www.rafcommands.com/Ross/Bomber/101B.html
-http://www.rafcommands.com/Ross/Bomber/218B.html
+| | 18 Sqn | Blenheim IV | ⛅️ West Raynham ||
+| | 101 Sqn | Blenheim IV | ⛅️ West Raynham ||
+| | 21 Sqn | Blenheim IV | ⛅️ Watton, Bodney ||
+| | 82 Sqn | Blenheim IV | ⛅️ Watton ||
+| | 105 Sqn | Blenheim IV | ⛅️ Watton ||
+| | 57 Sqn | Blenheim IV | ⛅️ Elgin  | From Coastal Command, 13/08/40|
+| | 88 Sqn | ❓ | ❓ |Blenheim I, 02/41. Boston I, 02/41. Boston II, 02/41|
+| | 107 Sqn | Blenheim IV | ⛅️ Wattisham ||
+| | 110 Sqn | Blenheim IV | ⛅️ Wattisham ||
+| | 114 Sqn | Blenheim IV | ⛅️ Horsham St. Faith | Oulton, 10/08/40 |
+| | 139 Sqn | Blenheim IV | ⛅️ Horsham St. Faith | |
+| | 218 Sqn | Blenheim IV | ⛅️ Oakington | |
 
 ### 3 Group
 
 | | Group/Squadron | Aircraft | Airfield | Remarks |
 | - | - | - | - | - |
-| | 7 Sqn | Stirling I | ⛅️ Leeming|⚠️|
-| | 9 Sqn | Wellington Ic | ⛅️ Honington||
+| | 7 Sqn | Stirling I ⚠️| ⛅️ Leeming| Reformed 01/08/40 |
+| | 9 Sqn | Wellington Ic | ⛅️ Honington ||
 | | 37 Sqn | Wellington Ia | ⛅️ Feltwell| Wellington Ic. To Middle East, 11/40|
 | | 38 Sqn | Wellington Ia | ⛅️ Marham| Wellington Ic. To Coastal Command, 11/40|
-
-http://www.rafcommands.com/Ross/Bomber/38B.html
-http://www.rafcommands.com/Ross/Bomber/37B.html
-http://www.rafcommands.com/Ross/Bomber/7B.html
-http://www.rafcommands.com/Ross/Bomber/9B.html
-http://www.rafcommands.com/Ross/Bomber/75B.html
-http://www.rafcommands.com/Ross/Bomber/99B.html
-http://www.rafcommands.com/Ross/Bomber/149B.html
-http://www.rafcommands.com/Ross/Bomber/115B.html
-http://www.rafcommands.com/Ross/Bomber/109B.html
-http://www.rafcommands.com/Ross/Bomber/214B.html
-http://www.rafcommands.com/Ross/Bomber/311B.html
+| | 75 Sqn | Wellington Ic | ⛅️ Feltwell | Mildenhall, 15/08/40|
+| | 99 Sqn | Wellington Ic | ⛅️ Newmarket | |
+| | 109 Sqn | Wellington Ic | ⛅️ Boscombe Down	 | ⚠️ 	Arrived 01/01/42. Special Duties: Wellington Ic, 12/40.|
+| | 115 Sqn | Wellington Ic | ⛅️ Marham | |
+| | 149 Sqn | Wellington Ic | ⛅️ Mildenhall | Maybe Wellington Ia |
+| | 214 Sqn | Wellington Ic | ⛅️ Stradishall | |
+| | 311 Sqn | Wellington Ic | ⛅️ Honington | Maybe Wellington Ia |
 
 ### 4 Group
-
-| | Group/Squadron | Aircraft | Airfield | Remarks |
-| - | - | - | - | - |
-| | 10 Sqn | Whitley V | ⛅️ Leeming|⚠️|
-| | 51 Sqn | Whitley V | ⛅️ Dishforth|⚠️|
+Used Whitley V, not available.
 
 ### 5 Group
-| | Group/Squadron | Aircraft | Airfield | Remarks |
-| - | - | - | - | - |
-| | 44 Sqn | Hampden I | ⛅️ Waddington|⚠️|
-| | 49 Sqn | Hampden I | ⛅️ Scampton|⚠️|
-| | 50 Sqn | Hampden I | ⛅️ Lindholme|⚠️|
+Used Hampden I, not available.
 
 # Luftwaffe (13 August 1940)
 
