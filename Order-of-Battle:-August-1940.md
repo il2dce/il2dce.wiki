@@ -1,9 +1,15 @@
 | Symbol | Meaning |
 | - | - |
-| ❓ | Unkown aircraft type or subtype |
+| ❓ | Unkown aircraft type/subtype or location |
 | 🌳 | Airfield is on map |
-| ⛅️ | Airfield is not on map (use airstart) |
-| ✔️ | Complete and confirmed, air unit is in the template |
+| ⛅️ | Airfield is not on map (use airstart or see remark for alternative airfield) |
+| ⚠️ | Airfield should be on map but is missing (see remark for alternative airfield) |
+
+
+| Status | Meaning |
+| - | - |
+| ✔️ | Air Unit is available in template |
+| :x: | Air Unit will not be available in template | 
 | ⚠️ | Warning or conflicting information, see remark for details |
 
 # Royal Air Force
