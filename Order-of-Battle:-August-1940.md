@@ -237,15 +237,15 @@ Used Hampden I, not available.
 ### VII. Fliegerkorps
 | | Group/Squadron | Aircraft | Airfield | Remarks |
 | - | - | - | - | - |
-| | I./StG 1 | Ju 87 B-2 | 🌳 Angers |⚠️ Missing in template|
-| ✔️ | II./StG 1 | Ju 87 B-2 | 🌳 Angers ||
+| | I./StG 1 | Ju 87 B-2 | ⛅️ Angers ||
+| ✔️ | II./StG 1 | Ju 87 B-2 | ⛅️ Angers ||
 | | I./StG 2 | Ju 87 B-2 | ⛅️ St. Malo ||
 | | II./StG 2 | Ju 87 B-2 | ⛅️ Lannion ||
 | ✔️ | I./StG 77 | Ju 87 B-2 | 🌳 Caen ||
 | ✔️ | II./StG 77 | Ju 87 B-2 | 🌳 Caen ||
 | ✔️ | III./StG 77 | Ju 87 B-2 | 🌳 Caen ||
 | ✔️ | V./LG 1 | Bf 110 | 🌳 Caen ||
-| | 2./AufkGr 11 | Do 215 B-1 | 🌳 Bernay |Do 17, Bf 110 |
+| ✔️| 2./AufkGr 11 | Do 215 B-1 | 🌳 Bernay |Do 17, Bf 110 |
 | | 2./AufkGr 123 | Do 215 B-1 | ⛅️ Paris |Do 17, Ju 88 |
 
 ### VII. Jagdfliegerführer 3
@@ -256,9 +256,9 @@ Used Hampden I, not available.
 | ✔️ | II./JG 2 | Bf 109 E-4 | 🌳 Beaumont-le-Roger ||
 | ✔️ | III./JG 2 | Bf 109 E-4 | 🌳 Le Havre ||
 | | Stab/JG 27 | Bf 109 ❓ | 🌳 Cherbourg-West ||
-| | I./JG 27 | Bf 109 ❓ | 🌳 Plumetot ||
-| | II./JG 27 | Bf 109 ❓ | 🌳 Crépon ||
-| | III./JG 27 | Bf 109 ❓ | 🌳 Carquebut ||
+| ✔️| I./JG 27 | Bf 109 ❓ | 🌳 Plumetot ||
+| ✔️| II./JG 27 | Bf 109 ❓ | 🌳 Crépon ||
+| ✔️| III./JG 27 | Bf 109 ❓ | 🌳 Carquebut ||
 | | Stab/JG 53 | Bf 109 ❓ | 🌳 Cherbourg ||
 | | I./JG 53 | Bf 109 ❓ | ⛅️ Rennes ||
 | | II./JG 53 | Bf 109 ❓ | ⛅️ Dinan ||
