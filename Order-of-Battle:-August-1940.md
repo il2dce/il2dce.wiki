@@ -23,17 +23,17 @@ Source: https://www.battleofbritain1940.net/document-28.html
 | | Group/Squadron | Aircraft | Airfield | Remarks |
 | - | - | - | - | - |
 | ✔️| 32 Sqn | Hurricane I | 🌳 Biggin Hill ||
-| | 501 Sqn | Hurricane I | 🌳 Gravesend ||
+| ✔️| 501 Sqn | Hurricane I | 🌳 Gravesend ||
 | ✔️| 610 Sqn | Spitfire I | 🌳 Biggin Hill ||
-| | 600 Sqn | Blenheim ❓ | 🌳 Manston ||
+|✔️ | 600 Sqn | Blenheim IVF | 🌳 Manston ||
 |✔️ | 56 Sqn | Hurricane I | 🌳 North Weald ||
 |✔️ | 151 Sqn | Hurricane I | 🌳 North Weald ||
 | | 85 Sqn | Hurricane I | ⛅️ Martlesham | One Flight |
 | | 25 Sqn | Blenheim ❓ | ⛅️ Martlesham ||
-| | 64 Sqn | Spitfire I | 🌳 Kenley ||
-| | 615 Sqn | Hurricane I | 🌳 Kenley ||
-| | 111 Sqn | Spitfire I | 🌳 Croydon ||
-| | 1 Sqn RCAF | Spitfire I | 🌳 Croydon | Operational 17 Aug |
+| ✔️| 64 Sqn | Spitfire I | 🌳 Kenley ||
+| ✔️| 615 Sqn | Hurricane I | 🌳 Kenley ||
+| ✔️| 111 Sqn | Spitfire I | 🌳 Croydon ||
+| ✔️| 1 Sqn RCAF | Spitfire I | 🌳 Croydon | Operational 17 Aug |
 |✔️ | 65 Sqn | Spitfire I | 🌳 Hornchurch ||
 | ✔️| 74 Sqn | Spitfire I | 🌳 Hornchurch ||
 | ✔️| 54 Sqn | Spitfire I | 🌳 Hornchurch ||
@@ -53,13 +53,13 @@ Source: https://www.battleofbritain1940.net/document-28.html
 | | 87 Sqn | Hurricane I | ⛅️ Exeter ||
 | | 213 Sqn | Hurricane I | ⛅️ Exeter ||
 | | 92 Sqn | Spitfire I | ⛅️ Pembury ||
-| | 609 Sqn | Spitfire I | ⚠️ Middle Wallop | Missing, use Andover |
-| | 638 Sqn | Hurricane I | ⚠️ Middle Wallop | Missing, use Andover |
-| | 604 Sqn | Blenheim ❓ | ⚠️ Middle Wallop | Missing, use Andover |
+|✔️ | 609 Sqn | Spitfire I | ⚠️ Middle Wallop | Missing, use Andover |
+| ✔️| 638 Sqn | Hurricane I | ⚠️ Middle Wallop | Missing, use Andover |
+|✔️ | 604 Sqn | Blenheim ❓ | ⚠️ Middle Wallop | Missing, use Andover |
 | | 152 Sqn | Spitfire I | ⛅️ Warmwell ||
 | | 234 Sqn | Spitfire I | ⛅️ St Eval ||
 | | 247 Sqn | Gladiator ❓ | ⛅️ Roborough ||
-| | 236 Sqn | Blenheim ❓ | 🌳 Thorney Island | Coastal Command|
+|✔️ | 236 Sqn | Blenheim IVF | 🌳 Thorney Island | Until 7 August; 15 Group Coastal Command|
 
 
 ### 12 Group
