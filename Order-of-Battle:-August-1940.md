@@ -22,29 +22,30 @@ Source: https://www.battleofbritain1940.net/document-28.html
 
 | | Group/Squadron | Aircraft | Airfield | Remarks |
 | - | - | - | - | - |
-| | 32 Sqn | Hurricane I | 🌳 Biggin Hill ||
+| ✔️| 32 Sqn | Hurricane I | 🌳 Biggin Hill ||
 | | 501 Sqn | Hurricane I | 🌳 Gravesend ||
-| | 610 Sqn | Spitfire I | 🌳 Biggin Hill ||
+| ✔️| 610 Sqn | Spitfire I | 🌳 Biggin Hill ||
 | | 600 Sqn | Blenheim ❓ | 🌳 Manston ||
-| | 56 Sqn | Hurricane I | 🌳 North Weald ||
-| | 151 Sqn | Hurricane I | 🌳 North Weald ||
+|✔️ | 56 Sqn | Hurricane I | 🌳 North Weald ||
+|✔️ | 151 Sqn | Hurricane I | 🌳 North Weald ||
 | | 85 Sqn | Hurricane I | ⛅️ Martlesham | One Flight |
 | | 25 Sqn | Blenheim ❓ | ⛅️ Martlesham ||
 | | 64 Sqn | Spitfire I | 🌳 Kenley ||
 | | 615 Sqn | Hurricane I | 🌳 Kenley ||
 | | 111 Sqn | Spitfire I | 🌳 Croydon ||
 | | 1 Sqn RCAF | Spitfire I | 🌳 Croydon | Operational 17 Aug |
-| | 65 Sqn | Spitfire I | 🌳 Hornchurch ||
-| | 74 Sqn | Spitfire I | 🌳 Hornchurch ||
-| | 54 Sqn | Spitfire I | 🌳 Hornchurch ||
-| | 43 Sqn | Hurricane I | 🌳 Tangmere ||
-| | 145 Sqn | Hurricane I | ⚠️ Westhampnet | Missing, use Tangmere |
-| | 601 Sqn | Spitfire I | 🌳 Tangmere ||
+|✔️ | 65 Sqn | Spitfire I | 🌳 Hornchurch ||
+| ✔️| 74 Sqn | Spitfire I | 🌳 Hornchurch ||
+| ✔️| 54 Sqn | Spitfire I | 🌳 Hornchurch ||
+| ✔️| 41 Sqn | Spitfire I | 🌳 Hornchurch | Until 9 August|
+|✔️ | 43 Sqn | Hurricane I | 🌳 Tangmere ||
+|✔️ | 145 Sqn | Hurricane I | 🌳 Westhampnet ||
+| ✔️| 601 Sqn | Spitfire I | 🌳 Tangmere ||
 | | 17 Sqn | Spitfire I | ⛅️ Debden |use North Weald|
 | | 85 Sqn | Hurricane I | ⛅️ Debden | One Flight, use North Weald |
-| | 1 Sqn | Hurricane I | 🌳 Northolt ||
-| | 257 Sqn | Hurricane I | 🌳 Northolt ||
-| | 303 Sqn | Hurricane I | 🌳 Northolt ||
+| ✔️| 1 Sqn | Hurricane I | 🌳 Northolt ||
+|✔️ | 257 Sqn | Hurricane I | 🌳 Northolt ||
+| ✔️| 303 Sqn | Hurricane I | 🌳 Northolt ||
 
 ### 10 Group
 | | Group/Squadron | Aircraft | Airfield | Remarks |
@@ -59,6 +60,13 @@ Source: https://www.battleofbritain1940.net/document-28.html
 | | 234 Sqn | Spitfire I | ⛅️ St Eval ||
 | | 247 Sqn | Gladiator ❓ | ⛅️ Roborough ||
 | | 236 Sqn | Blenheim ❓ | 🌳 Thorney Island | Coastal Command|
+
+
+### 12 Group
+| | Group/Squadron | Aircraft | Airfield | Remarks |
+| - | - | - | - | - |
+|✔️ | 264 Sqn | Defiant I | 🌳 Hornchurch | Arrived 22 August |
+
 
 ## Bomber Command (August 1940)
 
