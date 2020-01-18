@@ -132,27 +132,28 @@ Used Hampden I, not available.
 
 | | Group/Squadron | Aircraft | Airfield | Remarks |
 | - | - | - | - | - |
-| | I./KG 1 | He 111 ❓ | 🌳 Montdidier ||
-| | II./KG 1 | He 111 ❓ | 🌳 Montdidier ||
-| | III./KG 1 | He 111 ❓ | 🌳 Rosières-en-Santerre ||
-| ✔️ | Stab/KG 76 | Do 17 Z-2 | 🌳 Cormeilles-en-Vexin ||
+| | I./KG 1 | He 111 H-2 | 🌳 Montdidier ||
+| | II./KG 1 | He 111 H-2 | 🌳 Rosieres-en-Santerre ||
+| | III./KG 1 | He 111 H-2 | 🌳 Rosières-en-Santerre ||
+| ✔️ | Stab/KG 76 | Do 17 Z-2, Ju 88 A-1 | 🌳 Cormeilles-en-Vexin ||
 | ✔️ | I./KG 76 | Do 17 Z-2 | 🌳 Beauvais ||
 | ✔️ | II./KG 76 | Ju 88 A-1 | 🌳 Creil ||
 | ✔️ | III./KG 76 | Do 17 Z-2 | 🌳 Cormeilles-en-Vexin ||
-| ✔️ | 5./AufkGr 122 | Do 215 B-1 | 🌳 Haute-Fontaine | Ju 88, He 111, Do 17P |
+| ✔️ | 5./AufkGr 122 | ❓ Do 215 B-1 | 🌳 Haute-Fontaine | Ju 88, He 111, Do 17P |
+All units checked.
 
 ### II. Fliegerkorps
 | | Group/Squadron | Aircraft | Airfield | Remarks |
 | - | - | - | - | - |
 | | I./KG 2 | Do 17 Z-2 | ⛅️ Épinoy | Arras Saint-Liger instead? |
-| | II./KG 2 | Do 17 Z-2 | 🌳 Arras ||
+| | II./KG 2 | Do 17 Z-2 | ⛅️ Saint Léger ||
 | | III./KG 2 | Do 17 Z-2 | ⛅️ Cambrai | Arras Saint-Liger instead? |
 | | I./KG 3 | Do 17 Z-2 | ⛅️ Le Culot || 
 | | II./KG 3 | Do 17 Z-2 | ⛅️ Antwerp/Deurne ||
 | | III./KG 3 | Do 17 Z-2 | ⛅️ Sint-Truiden ||
-| | I./KG 53 | He 111 ❓ | ⛅️ Lille-Nord | Merville Galonne instead? |
-| | II./KG 53 | He 111 ❓ | ⛅️ Lille-Nord | Merville Galonne instead? |
-| | III./KG 53 | He 111 ❓ | ⛅️ Lille-Nord | Merville Galonne instead? |
+| | I./KG 53 | He 111 H-2 | ⛅️ Vitry-en-Artois | Merville Galonne instead? |
+| | II./KG 53 | He 111 H-2 | ⛅️ Lille-Nord | Merville Galonne instead? |
+| | III./KG 53 | He 111 H-2 | ⛅️ Lille-Mouvaux | Merville Galonne instead? |
 | ✔️ | II./StG 3 | Ju 87 B-2 | 🌳 Pas de Calais ||
 | ✔️ | IV./StG 3 | Ju 87 B-2 | 🌳 Tramecourt ||
 | | 1./ErprGr 210 | Bf 110 ❓/B | 🌳 Calais-Marck | |
@@ -239,6 +240,7 @@ Used Hampden I, not available.
 | - | - | - | - | - |
 | | I./StG 1 | Ju 87 B-2 | ⛅️ Angers ||
 | ✔️ | II./StG 1 | Ju 87 B-2 | ⛅️ Angers ||
+|  | I./StG 3 | Ju 87 B-2 | 🌳 Barly ???| Was assigned to StG 1|
 | | I./StG 2 | Ju 87 B-2 | ⛅️ St. Malo ||
 | | II./StG 2 | Ju 87 B-2 | ⛅️ Lannion ||
 | ✔️ | I./StG 77 | Ju 87 B-2 | 🌳 Caen ||
